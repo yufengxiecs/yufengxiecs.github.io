@@ -72,6 +72,17 @@ al_folio:
   upgrade:
     channel: stable
     auto_apply_safe_fixes: false
+  navbar:
+    title: 'Yufeng Xie'
+    links:
+      - title: 'About'
+        url: '/'
+      - title: 'News'
+        url: '/news/'
+      - title: 'Publications'
+        url: '/publications/'
+      - title: 'CV'
+        url: '/cv/'
 
 # -----------------------------------------------------------------------------
 # RSS Feed
@@ -87,11 +98,17 @@ navbar_fixed: true
 footer_fixed: true
 
 # Navigation bar configuration
-pages_list:
-  about: {title: 'About'}
-  news: {title: 'News'}
-  publications: {title: 'Publications'}
-  cv: {title: 'CV'}
+navbar:
+  title: 'Yufeng Xie'
+  links:
+    - title: 'About'
+      url: '/'
+    - title: 'News'
+      url: '/news/'
+    - title: 'Publications'
+      url: '/publications/'
+    - title: 'CV'
+      url: '/cv/'
 search_enabled: true
 socials_in_search: true
 posts_in_search: true
